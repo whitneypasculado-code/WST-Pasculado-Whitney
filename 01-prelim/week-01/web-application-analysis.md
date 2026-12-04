@@ -34,3 +34,5 @@ The database might store user account information, class details, student and te
 ### 6. How does the client communicate with the server?
 
 The client communicates with the server through the internet using HTTP or HTTPS protocols. When users open a class, submit an assignment, or check their grades, the browser sends requests to the server. The server processes the requests and sends back the required information to display on the screen.
+
+This analysis is based on the visible features of Google Classroom and general understanding of web applications. It does not represent the actual internal architecture of Google Classroom.

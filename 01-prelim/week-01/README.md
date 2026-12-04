@@ -4,7 +4,7 @@
 
 - **Student Name:** Whitney R. Pasculado
 - **Course and Section:** BSIT – 3A
-- **Activity Title:** Development Environment Setup, Web Application Analysis, and Web Architecture Planning
+- **Activity Title:** Development Environment Setup,GitHub Repository, Web Application Analysis, and Web Architecture Diagram 
 
 ## Activity Objectives
 
